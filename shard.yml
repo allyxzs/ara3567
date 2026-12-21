@@ -1,0 +1,10 @@
+name: ara3567
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Flash & Studio Light Storage Estimator — estimates cards and backups for studio frames: gigabytes, per-card load and archive total (ARA 3567, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3567:
+    main: src/main.cr
